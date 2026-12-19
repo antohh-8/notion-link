@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://IL-TUO-LINK-NOTION",
+      "permanent": false
+    }
+  ]
+}
