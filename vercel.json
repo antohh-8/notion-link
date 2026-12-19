@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://IL-TUO-LINK-NOTION",
+      "destination": "https://speckled-rosemary-f8d.notion.site",
       "permanent": false
     }
   ]
